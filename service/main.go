@@ -92,5 +92,10 @@ func main() {
 		case "выход":
 			return
 		}
+		
 	}
+
+
 }
+
+// func 
